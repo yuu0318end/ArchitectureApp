@@ -1,4 +1,4 @@
-export default function ProgressPage() {
+export default function ProgressPostPage() {
   return (
     <div>
       <h2>現場進捗</h2>
