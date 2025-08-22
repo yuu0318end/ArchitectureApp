@@ -1,6 +1,6 @@
 export default function ToolsPage() {
   return (
-    <div style={{ padding: '10px' }}>
+    <div>
       <h2>道具管理</h2>
       <ul>
         <li>ハンマー - 倉庫</li>
