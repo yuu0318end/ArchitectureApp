@@ -4,12 +4,15 @@ export default function ProgressPostPage() {
       <h2>現場進捗</h2>
       <div>
         <div>
-          今日の進捗: コンクリート打設完了
+          日付:
+          <input type="date" />
         </div>
       </div>
       <form>
-        <input type="text" placeholder="進捗を入力..."/>
+        <input type="text" placeholder="進捗を入力..." />
+        <br />
         <input type="file" />
+        <br />
         <button>投稿</button>
       </form>
     </div>
